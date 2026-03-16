@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1> Typing Speed Test</h1>
+            <div class="mode-toggle">
+                <button id="themeToggle"> Dark</button>
+            </div>
+        </header>
+
+        <!-- Login/Register Modal -->
+        <div id="authModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2 id="modalTitle">Login</h2>
+                <form id="authForm">
+                    <input type="text" id="username" placeholder="Username" required>
+                    <input type="email" id="email" placeholder="Email">
+                    <input type="password" id="password" placeholder="Password" required>
+                    <button type="submit">Login</button>
+                    <button type="button" id="toggleAuth">Register instead</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Main Game -->
+        <div id="gameScreen">
+            <!-- Settings -->
+            <div class="settings">
+                <button id="loginBtn" class="btn-primary">Login/Register</button>
+                <label>
+                    Difficulty:
+                    <select id="difficulty">
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="hard" selected>Hard</option>
+                    </select>
+                </label>
+                <label>
+                    Time: 
+                    <select id="timeLimit">
+                        <option value="30">30s</option>
+                        <option value="60" selected>60s</option>
+                        <option value="120">120s</option>
+                    </select>
+                </label>
+                <button id="startBtn" class="btn-primary">Start Test</button>
+            </div>
+
+            <!-- Timer & Stats -->
+            <div id="stats" class="hidden">
+                <div>Time: <span id="timer">60</span>s</div>
+                <div>WPM: <span id="liveWPM">0</span></div>
+                <div>Accuracy: <span id="liveAccuracy">0</span>%</div>
+            </div>
+
+            <!-- Typing Area -->
+            <div id="typingArea" class="typing-area hidden">
+                <div id="targetText"></div>
+                <textarea id="userInput" placeholder="Start typing..." disabled></textarea>
+            </div>
+
+            <!-- Results -->
+            <div id="results" class="results hidden">
+                <h2>Test Complete!</h2>
+                <div class="score">WPM: <span id="finalWPM">0</span></div>
+                <div class="score">Accuracy: <span id="finalAccuracy">0</span>%</div>
+                <div class="score">Errors: <span id="errors">0</span></div>
+                <button id="saveScore" class="btn-primary">Save Score</button>
+                <button id="newTest" class="btn-secondary">New Test</button>
+            </div>
+
+            <!-- Leaderboard -->
+            <div id="leaderboard">
+                <h2>🏆 Leaderboard (Top 10)</h2>
+                <table id="leaderboardTable">
+                    <thead>
+                        <tr><th>Rank</th><th>Username</th><th>WPM</th><th>Accuracy</th></tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+                <button id="refreshLB">Refresh</button>
+            </div>
+
+            <!-- Profile History -->
+            <div id="profile" class="hidden">
+                <h2>Your History</h2>
+                <table id="historyTable">
+                    <thead>
+                        <tr><th>Date</th><th>WPM</th><th>Accuracy</th><th>Difficulty</th></tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

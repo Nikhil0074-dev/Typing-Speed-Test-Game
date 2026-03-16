@@ -1,0 +1,38 @@
+{
+  "easy": [
+    "Practice makes perfect.",
+    "The quick brown fox jumps over the lazy dog.",
+    "Hello world this is a typing test.",
+    "Today is a good day to learn.",
+    "Fast typing improves productivity.",
+    "Short sentences are easy to type.",
+    "Learning new skills takes time.",
+    "Consistency is key to success.",
+    "Type quickly and accurately.",
+    "This is sentence number ten."
+  ],
+  "medium": [
+    "Technology is evolving rapidly and software development plays an important role in modern society.",
+    "Programming requires patience dedication and continuous learning to master complex concepts.",
+    "Web development combines HTML CSS JavaScript and backend technologies for full stack applications.",
+    "Databases store structured data efficiently allowing quick retrieval and manipulation.",
+    "User authentication protects sensitive information using secure password hashing methods.",
+    "Real-time feedback helps users improve typing speed and accuracy during practice sessions.",
+    "Leaderboards motivate players to compete and achieve higher words per minute scores.",
+    "Dark mode reduces eye strain during long typing practice sessions at night.",
+    "Responsive design ensures the typing interface works well on all devices.",
+    "JSON files organize text data neatly for easy loading in JavaScript applications."
+  ],
+  "hard": [
+    "Asynchronous JavaScript execution enables non-blocking operations improving web application performance significantly through event loops promises and async await syntax.",
+    "Flask microframework provides a lightweight foundation for Python web development with routing templating and database integration capabilities.",
+    "SQLite embedded database engine offers ACID compliant transactions in a serverless architecture perfect for development and small applications.",
+    "bcrypt password hashing algorithm applies adaptive key derivation function to securely store user credentials resistant to brute force attacks.",
+    "CORS Cross-Origin Resource Sharing policy allows controlled access to resources from different origins essential for AJAX requests in SPAs.",
+    "Event delegation optimizes performance by attaching single event listener to parent element handling child events through bubbling mechanism.",
+    "CSS custom properties variables enable dynamic theming like dark light mode switching across entire application seamlessly.",
+    "Debouncing technique limits function execution frequency useful for input events preventing excessive API calls during typing.",
+    "LocalStorage persists data client-side ideal for user preferences scores but limited by storage quota and security considerations.",
+    "WPM calculation divides character count by five approximating words then divides by time yielding standard typing speed metric."
+  ]
+}

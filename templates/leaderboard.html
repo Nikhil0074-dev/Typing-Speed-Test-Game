@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Leaderboard</title>
+    <link rel="stylesheet" href="../frontend/style.css">
+</head>
+<body data-theme="light">
+    <div class="container">
+        <header><h1>🏆 Leaderboard</h1><a href="../frontend/index.html">Back to Game</a></header>
+        <table id="leaderboardTable">
+            <thead><tr><th>Rank</th><th>User</th><th>WPM</th><th>Acc</th></tr></thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <script>
+        fetch('/api/leaderboard').then(r=>r.json()).then(data => {
+            const tbody = document.querySelector('#leaderboardTable tbody');
+            data.forEach((row,i) => {
+                tbody.innerHTML += `<tr><td>${i+1}</td><td>${row.username}</td><td>${row.wpm}</td><td>${row.accuracy}%</td></tr>`;
+            });
+        });
+    </script>
+</body>
+</html>

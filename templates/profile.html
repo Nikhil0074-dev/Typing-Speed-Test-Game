@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" href="../frontend/style.css">
+</head>
+<body data-theme="light">
+    <div class="container">
+        <header><h1>Your History</h1><a href="../frontend/index.html">Back to Game</a></header>
+        <table id="historyTable">
+            <thead><tr><th>Date</th><th>WPM</th><th>Acc</th><th>Diff</th></tr></thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <script>
+        const user = localStorage.getItem('currentUser') || prompt('Username');
+        fetch(`/api/history?user=${user}`).then(r=>r.json()).then(data => {
+            const tbody = document.querySelector('#historyTable tbody');
+            data.forEach(row => {
+                tbody.innerHTML += `<tr><td>${row.date}</td><td>${row.wpm}</td><td>${row.accuracy}%</td><td>${row.difficulty}</td></tr>`;
+            });
+        });
+    </script>
+</body>
+</html>
