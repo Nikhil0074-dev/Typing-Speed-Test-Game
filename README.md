@@ -194,7 +194,7 @@ LIMIT 10;
 ##  Project File Structure
 
 ```
-typing-speed-game/
+Typing Speed Test Game/
 │
 ├── frontend/
 │   ├── index.html         # Main game UI
